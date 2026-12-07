@@ -1,0 +1,23 @@
+name: My first Workflow
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Run a one-line script
+      run: echo Hello, world!
+    
+    - name: Run a multi-line script
+      run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
+    - name: List files in the current directory and store in the output.txt file
+      run: ls -la > output.txt
+      shell: bash
+
+  
