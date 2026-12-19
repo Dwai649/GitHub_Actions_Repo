@@ -20,4 +20,13 @@ jobs:
       run: ls -la > output.txt
       shell: bash
 
+  second_job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+  
+    - name: Run a script to display the contents of output.txt
+      run: cat output.txt
+      shell: bash
   
