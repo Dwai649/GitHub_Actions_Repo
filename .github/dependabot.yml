@@ -10,5 +10,5 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
-    reviewers:
+    assignees:
       - "kk-security/lab-engineering"
